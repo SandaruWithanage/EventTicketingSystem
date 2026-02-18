@@ -72,3 +72,4 @@ Client runs at `http://localhost:5173`.
 - `server/controllers`: Business logic.
 - `client/src/pages`: React views.
 - `client/src/context`: Global state (Auth).
+"# EventTicketingSystem" 
